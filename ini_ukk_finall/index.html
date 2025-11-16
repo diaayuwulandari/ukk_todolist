@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TodoList Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="judul">Todo List Application</h1>
+    <div class="form-login">
+      <form id="loginForm">
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input autocomplete="off" type="email" id="email" placeholder="Masukkan email anda" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input autocomplete="off" type="password" id="password" placeholder="Masukkan password anda" required>
+        </div>
+        <button type="submit" class="btn-login">Login</button>
+        <p class="error-message" id="errorMsg"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

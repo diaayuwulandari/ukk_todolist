@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="sidebar">
+    <button class="toggle-btn" id="toggleBtn">⮜</button>
+    <div class="sidebar-header">Employee</div>
+    <div class="menu">
+      <div class="menu-item active" data-page="tasks">Tasks</div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="header">
+      <h1>Tasks</h1>
+      <button class="btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div id="contentArea"></div>
+  </div>
+
+  <script src="employee.js"></script>
+</body>
+</html>
